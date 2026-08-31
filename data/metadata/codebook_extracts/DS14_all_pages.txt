@@ -1,0 +1,876 @@
+--- PDF PAGE 1 ---
+National Social Life, Health, and
+Aging Project (NSHAP): Wave 2
+ICPSR 34921
+and Partner Data Collection,
+[United States], 2010-2011
+ICPSR Codebook for Sleep Statistics Data,
+Public-Use
+Inter-university Consortium for
+Political and Social Research
+P.O. Box 1248
+Ann Arbor, Michigan 48106
+www.icpsr.umich.edu
+
+
+--- PDF PAGE 2 ---
+National Social Life, Health, and Aging Project (NSHAP): Wave 2 and
+Partner Data Collection, [United States], 2010-2011
+Linda J. Waite
+University of Chicago. Department of Sociology
+Kathleen A. Cagney
+University of Chicago. Department of Sociology, and Department of
+Health Studies
+William Dale
+University of Chicago. Department of Medicine. Section of Geriatrics
+and Palliative Medicine
+Elbert Huang
+University of Chicago. Department of Medicine
+Edward O. Laumann
+University of Chicago. Department of Sociology
+Martha K. McClintock
+University of Chicago. Department of Psychology, and Department of
+Comparative Human Development
+Colm A. O'Muircheartaigh
+Irving B. Harris Graduate School of Public Policy Studies
+L. Phillip Schumm
+University of Chicago. Department of Health Studies
+Benjamin Cornwell
+Cornell University. Department of Sociology
+
+--- PDF PAGE 3 ---
+Terms of Use
+The terms of use for this study can be found at:
+http://www.icpsr.umich.edu/icpsrweb/ICPSR/studies/34921/terms
+Information about Copyrighted Content
+Some instruments administered for studies archived with ICPSR may contain in whole
+or substantially in part contents from copyrighted instruments. Reproductions of the
+instruments are provided as documentation for the analysis of the data associated with
+this collection. Restrictions on "fair use" apply to all copyrighted content. More information
+about the reproduction of copyrighted works by educators and librarians is available from
+the United States Copyright Office.
+NOTICE
+WARNING CONCERNING COPYRIGHT RESTRICTIONS
+The copyright law of the United States (Title 17, United States Code) governs the making
+of photocopies or other reproductions of copyrighted material. Under certain conditions
+specified in the law, libraries and archives are authorized to furnish a photocopy or other
+reproduction. One of these specified conditions is that the photocopy or reproduction is
+not to be "used for any purpose other than private study, scholarship, or research." If a
+user makes a request for, or later uses, a photocopy or reproduction for purposes in
+excess of "fair use," that user may be liable for copyright infringement.
+
+--- PDF PAGE 4 ---
+ICPSR PROCESSING NOTES FOR #34921 
+National Social Life, Health and Aging Project (NSHAP): Wave 2 and Partner Data 
+Collection, [United States], 2010-2011 
+DS 14: Sleep Statistics Data, Public-Use 
+1. Related Data Collections: Please refer to the related data collections ICPSR 
+20541, National Social Life, Health, and Aging Project (NSHAP): Wave 1 and 
+ICPSR 36873, National Social Life, Health and Aging Project (NSHAP): Wave 3 
+for further information regarding the NSHAP project.   
+ 
+2. Stata Notes: Stata notes have been added by the P.I. providing additional 
+information for variables across the data collection. For example, any time a 
+question was asked in the leave-behind questionnaire for either some or all of the 
+respondents, a note indicating this has been attached to the corresponding 
+variable. Users may reference the zip package found in Dataset 16: Original 
+NSHAP Wave 2 Stata Public-Use Data Files and access notes attached to 
+variables by entering the command ‘. notes' within the Stata command syntax for 
+a particular data file. These notes have also been provided in the Original P.I. 
+Documentation Codebooks found in the zip package. 
+ 
+3. Additional Data Files: This collection is being released in seventeen parts: 
+Datasets 1 through 15 contain the ICPSR-processed files; Dataset 16 contains 
+the original Public-Use Stata data files with extended and nonextended missing 
+values provided by the P.I. in a zip file package. Dataset 17 contains the original 
+Restricted-Use Stata data files provided by the P.I. in a zip file package. 
+ 
+4. Variable Link: The identification variable SU_ID can be used to link the agency 
+records across the waves of the survey. 
+ 
+5. Additional Information: 
+ 
+a. Users should note that the National Social Life, Health, and Aging Project 
+(NSHAP) Release Manual applies to all NSHAP Waves (ICPSR 20541, 
+34921, and 36873). 
+ 
+b. Please note that that the NSHAP Release Manual refers to a README file 
+in the introduction of Chapter 2: Multum Drug Category Hierarchy that is 
+not being released by ICPSR. 
+ 
+c. Users should refer to the P.I. Wave 2 Questionnaires (In-Person 
+Questionnaire, Leave-Behind Questionnaire, Biomeasure Questionnaire, 
+Proxy Questionnaire, and the Activity and Sleep Booklet) found in the 
+Data Collection Instrument for further information and an in-depth 
+description of the individual interview paths used throughout the data.  
+ 
+
+--- PDF PAGE 5 ---
+d. ICPSR has included an Excel crosswalk document which details the 
+variables present across the waves of NSHAP, as well as which variables 
+are included in the Public- and Restricted-Use versions of each wave. 
+ 
+e. Please visit the NORC at the University of Chicago
+ website for more 
+information on this collection, including information on sampling and 
+weights.  
+ 
+ 
+
+--- PDF PAGE 6 ---
+ICPSR 34921
+National Social Life, Health, and Aging Project (NSHAP): Wave
+2 and Partner Data Collection, [United States], 2010-2011
+Variable Description and Frequencies
+Note: Frequencies displayed for the variables are not
+weighted. They are purely descriptive and may not be
+representative of the study population. Please review any
+sampling or weighting information available with the study.
+Summary statistics (minimum, maximum, arithmetic mean,
+median, mode, and standard deviation) may not be available
+for every variable in the codebook. Conversely, a listing of
+frequencies in table format may not be present for every
+variable in the codebook either. However, all variables in the
+dataset are present and display sufficient information about
+each variable. These decisions are made intentionally and are
+at the discretion of the archive producing this codebook.
+- 1 -
+
+--- PDF PAGE 7 ---
+Sleep Statistics Data, Public-Use
+ID: respondent id
+Respondent ID
+Value Label Unweighted
+Frequency
+%
+100033 - 2 0.1 %
+100067 - 3 0.1 %
+100149 - 2 0.1 %
+100177 - 3 0.1 %
+100424 - 3 0.1 %
+100469 - 3 0.1 %
+100566 - 3 0.1 %
+100787 - 3 0.1 %
+100843 - 3 0.1 %
+100891 - 3 0.1 %
+100986 - 3 0.1 %
+101066 - 3 0.1 %
+101084 - 3 0.1 %
+101148 - 3 0.1 %
+101256 - 3 0.1 %
+101273 - 3 0.1 %
+101447 - 3 0.1 %
+101512 - 3 0.1 %
+101667 - 3 0.1 %
+101985 - 3 0.1 %
+102060 - 3 0.1 %
+102307 - 3 0.1 %
+102369 - 3 0.1 %
+102437 - 3 0.1 %
+102542 - 3 0.1 %
+102601 - 2 0.1 %
+102638 - 3 0.1 %
+102640 - 3 0.1 %
+102780 - 3 0.1 %
+102975 - 3 0.1 %
+103053 - 3 0.1 %
+103216 - 3 0.1 %
+103237 - 3 0.1 %
+- 2 -
+
+--- PDF PAGE 8 ---
+Value Label Unweighted
+Frequency
+%
+103387 - 3 0.1 %
+103432 - 3 0.1 %
+103466 - 3 0.1 %
+103654 - 3 0.1 %
+103727 - 3 0.1 %
+103942 - 2 0.1 %
+103988 - 3 0.1 %
+104103 - 2 0.1 %
+104174 - 3 0.1 %
+104265 - 3 0.1 %
+104470 - 3 0.1 %
+104587 - 3 0.1 %
+104766 - 3 0.1 %
+104778 - 3 0.1 %
+104882 - 3 0.1 %
+105211 - 3 0.1 %
+105269 - 3 0.1 %
+ Total 2,128 100%
+Please note that only the first 50 response categories are displayed in the PDF codebook. To view all response categories, please
+analyze the data file in the statistical package of your choice (SAS, SPSS, Stata, R).
+Based upon 2,128 valid cases out of 2,128 total cases.
+Location: 1-6 (width: 6; decimal: 0)
+Variable Type: character 
+NIGHT: Number of night actigraph worn
+Number of night actigraph worn
+Value Label Unweighted
+Frequency
+%
+1 - 727 34.2 %
+2 - 721 33.9 %
+3 - 680 32.0 %
+ Total 2,128 100%
+Based upon 2,128 valid cases out of 2,128 total cases.
+• Mean: 1.98
+• Median: 2.00
+• Mode: 1.00
+• Minimum: 1.00
+• Maximum: 3.00
+- 3 -
+
+--- PDF PAGE 9 ---
+• Standard Deviation: 0.81
+Location: 7-7 (width: 1; decimal: 0)
+Variable Type: numeric 
+REST_START: Start of rest interval string
+Start of rest interval string
+Value Label Unweighted
+Frequency
+%
+01apr2011 19:53:45 - 1 0.0 %
+01apr2011 22:48:30 - 1 0.0 %
+01apr2011 22:58:15 - 1 0.0 %
+01apr2011 23:00:00 - 1 0.0 %
+01apr2011 23:01:00 - 1 0.0 %
+01apr2011 23:48:45 - 1 0.0 %
+01dec2010 00:09:15 - 1 0.0 %
+01dec2010 00:19:30 - 1 0.0 %
+01dec2010 00:35:30 - 1 0.0 %
+01dec2010 21:48:15 - 1 0.0 %
+01dec2010 22:12:45 - 1 0.0 %
+01dec2010 22:21:00 - 1 0.0 %
+01dec2010 22:25:45 - 1 0.0 %
+01dec2010 22:33:15 - 1 0.0 %
+01dec2010 22:37:00 - 1 0.0 %
+01dec2010 22:51:45 - 1 0.0 %
+01dec2010 23:02:00 - 1 0.0 %
+01dec2010 23:07:45 - 1 0.0 %
+01dec2010 23:12:30 - 1 0.0 %
+01dec2010 23:33:45 - 1 0.0 %
+01feb2011 20:46:00 - 1 0.0 %
+01feb2011 23:59:15 - 1 0.0 %
+01jun2011 20:14:00 - 1 0.0 %
+01jun2011 23:18:00 - 1 0.0 %
+01mar2011 21:50:45 - 1 0.0 %
+01mar2011 22:02:00 - 1 0.0 %
+01mar2011 22:48:00 - 1 0.0 %
+01may2011 20:51:30 - 1 0.0 %
+01may2011 21:33:45 - 1 0.0 %
+01may2011 21:46:15 - 1 0.0 %
+01may2011 21:47:30 - 1 0.0 %
+01nov2010 00:50:45 - 1 0.0 %
+- 4 -
+
+--- PDF PAGE 10 ---
+Value Label Unweighted
+Frequency
+%
+01nov2010 20:17:30 - 1 0.0 %
+01nov2010 20:45:15 - 1 0.0 %
+01nov2010 21:39:00 - 1 0.0 %
+01nov2010 22:29:45 - 1 0.0 %
+01nov2010 22:49:45 - 1 0.0 %
+01nov2010 22:58:45 - 1 0.0 %
+01nov2010 23:01:45 - 1 0.0 %
+01nov2010 23:09:00 - 1 0.0 %
+01oct2010 00:11:00 - 1 0.0 %
+01oct2010 00:18:00 - 1 0.0 %
+01oct2010 00:30:45 - 1 0.0 %
+01oct2010 12:45:00 - 1 0.0 %
+01oct2010 18:59:00 - 1 0.0 %
+01oct2010 20:48:00 - 1 0.0 %
+01oct2010 20:56:45 - 1 0.0 %
+01oct2010 21:26:30 - 1 0.0 %
+01oct2010 21:51:45 - 1 0.0 %
+01oct2010 22:02:30 - 1 0.0 %
+ Total 2,128 100%
+Please note that only the first 50 response categories are displayed in the PDF codebook. To view all response categories, please
+analyze the data file in the statistical package of your choice (SAS, SPSS, Stata, R).
+Based upon 2,128 valid cases out of 2,128 total cases.
+Location: 8-25 (width: 18; decimal: 0)
+Variable Type: character 
+REST_STOP: End of rest interval string
+End of rest interval string
+Value Label Unweighted
+Frequency
+%
+01apr2011 06:01:45 - 1 0.0 %
+01apr2011 06:08:30 - 1 0.0 %
+01apr2011 06:19:45 - 1 0.0 %
+01apr2011 06:36:45 - 1 0.0 %
+01apr2011 06:43:00 - 1 0.0 %
+01apr2011 07:23:00 - 1 0.0 %
+01apr2011 08:24:45 - 1 0.0 %
+01apr2011 08:34:45 - 1 0.0 %
+01dec2010 04:58:15 - 1 0.0 %
+- 5 -
+
+--- PDF PAGE 11 ---
+Value Label Unweighted
+Frequency
+%
+01dec2010 06:33:00 - 1 0.0 %
+01dec2010 07:03:00 - 1 0.0 %
+01dec2010 08:50:45 - 1 0.0 %
+01dec2010 09:21:00 - 1 0.0 %
+01dec2010 09:23:30 - 1 0.0 %
+01dec2010 09:42:45 - 1 0.0 %
+01feb2011 08:29:45 - 1 0.0 %
+01jan2011 04:18:15 - 1 0.0 %
+01mar2011 05:56:00 - 1 0.0 %
+01mar2011 08:08:45 - 1 0.0 %
+01may2011 05:44:45 - 1 0.0 %
+01may2011 05:56:45 - 1 0.0 %
+01may2011 06:30:45 - 1 0.0 %
+01may2011 06:36:30 - 1 0.0 %
+01may2011 06:40:45 - 1 0.0 %
+01may2011 07:26:30 - 1 0.0 %
+01may2011 07:32:30 - 1 0.0 %
+01may2011 07:47:15 - 1 0.0 %
+01nov2010 04:05:00 - 1 0.0 %
+01nov2010 05:02:00 - 1 0.0 %
+01nov2010 05:26:00 - 1 0.0 %
+01nov2010 05:27:30 - 1 0.0 %
+01nov2010 05:32:00 - 1 0.0 %
+01nov2010 05:56:15 - 1 0.0 %
+01nov2010 05:59:45 - 1 0.0 %
+01nov2010 06:39:45 - 1 0.0 %
+01nov2010 06:46:45 - 1 0.0 %
+01nov2010 07:22:00 - 1 0.0 %
+01nov2010 08:18:00 - 1 0.0 %
+01nov2010 08:32:45 - 1 0.0 %
+01oct2010 04:08:45 - 1 0.0 %
+01oct2010 04:59:00 - 1 0.0 %
+01oct2010 05:33:15 - 1 0.0 %
+01oct2010 06:35:30 - 1 0.0 %
+01oct2010 06:48:45 - 1 0.0 %
+01oct2010 06:50:15 - 1 0.0 %
+01oct2010 06:51:45 - 1 0.0 %
+01oct2010 07:48:30 - 1 0.0 %
+01oct2010 08:05:15 - 1 0.0 %
+- 6 -
+
+--- PDF PAGE 12 ---
+Value Label Unweighted
+Frequency
+%
+01oct2010 08:14:15 - 1 0.0 %
+01oct2010 08:29:45 - 1 0.0 %
+ Total 2,128 100%
+Please note that only the first 50 response categories are displayed in the PDF codebook. To view all response categories, please
+analyze the data file in the statistical package of your choice (SAS, SPSS, Stata, R).
+Based upon 2,128 valid cases out of 2,128 total cases.
+Location: 26-43 (width: 18; decimal: 0)
+Variable Type: character 
+START: Start of sleep interval string
+Start of sleep interval string
+Value Label Unweighted
+Frequency
+%
+01apr2011 20:02:00 - 1 0.0 %
+01apr2011 22:51:30 - 1 0.0 %
+01apr2011 23:03:00 - 1 0.0 %
+01apr2011 23:12:45 - 1 0.0 %
+01apr2011 23:33:00 - 1 0.0 %
+01dec2010 00:31:45 - 1 0.0 %
+01dec2010 00:43:00 - 1 0.0 %
+01dec2010 01:02:30 - 1 0.0 %
+01dec2010 02:59:45 - 1 0.0 %
+01dec2010 22:01:15 - 1 0.0 %
+01dec2010 22:27:00 - 1 0.0 %
+01dec2010 22:31:45 - 1 0.0 %
+01dec2010 22:36:30 - 1 0.0 %
+01dec2010 22:40:30 - 1 0.0 %
+01dec2010 22:54:15 - 1 0.0 %
+01dec2010 23:18:00 - 1 0.0 %
+01dec2010 23:26:30 - 1 0.0 %
+01dec2010 23:32:00 - 1 0.0 %
+01feb2011 00:02:15 - 1 0.0 %
+01feb2011 21:01:45 - 1 0.0 %
+01jun2011 20:47:45 - 1 0.0 %
+01jun2011 23:37:30 - 1 0.0 %
+01mar2011 21:50:45 - 1 0.0 %
+01mar2011 22:20:45 - 1 0.0 %
+01may2011 00:12:00 - 1 0.0 %
+- 7 -
+
+--- PDF PAGE 13 ---
+Value Label Unweighted
+Frequency
+%
+01may2011 20:56:15 - 1 0.0 %
+01may2011 21:33:45 - 1 0.0 %
+01may2011 21:48:15 - 1 0.0 %
+01may2011 21:57:00 - 1 0.0 %
+01nov2010 00:54:45 - 1 0.0 %
+01nov2010 03:12:45 - 1 0.0 %
+01nov2010 20:48:45 - 1 0.0 %
+01nov2010 20:57:00 - 1 0.0 %
+01nov2010 21:39:30 - 1 0.0 %
+01nov2010 22:47:15 - 1 0.0 %
+01nov2010 22:55:15 - 1 0.0 %
+01nov2010 23:12:45 - 1 0.0 %
+01nov2010 23:17:15 - 1 0.0 %
+01nov2010 23:21:45 - 1 0.0 %
+01oct2010 00:18:45 - 1 0.0 %
+01oct2010 00:30:45 - 1 0.0 %
+01oct2010 00:43:30 - 1 0.0 %
+01oct2010 01:17:30 - 1 0.0 %
+01oct2010 02:19:30 - 1 0.0 %
+01oct2010 13:09:45 - 1 0.0 %
+01oct2010 19:11:15 - 1 0.0 %
+01oct2010 21:09:00 - 1 0.0 %
+01oct2010 21:11:30 - 1 0.0 %
+01oct2010 21:33:15 - 1 0.0 %
+01oct2010 22:06:45 - 1 0.0 %
+ Total 2,128 100%
+Please note that only the first 50 response categories are displayed in the PDF codebook. To view all response categories, please
+analyze the data file in the statistical package of your choice (SAS, SPSS, Stata, R).
+Based upon 2,128 valid cases out of 2,128 total cases.
+Location: 44-61 (width: 18; decimal: 0)
+Variable Type: character 
+STOP: End of sleep interval string
+End of sleep interval string
+Value Label Unweighted
+Frequency
+%
+01apr2011 05:24:30 - 1 0.0 %
+01apr2011 06:01:30 - 1 0.0 %
+- 8 -
+
+--- PDF PAGE 14 ---
+Value Label Unweighted
+Frequency
+%
+01apr2011 06:08:15 - 1 0.0 %
+01apr2011 06:33:00 - 1 0.0 %
+01apr2011 06:42:45 - 1 0.0 %
+01apr2011 07:03:15 - 1 0.0 %
+01apr2011 08:24:30 - 1 0.0 %
+01apr2011 08:26:45 - 1 0.0 %
+01dec2010 03:48:45 - 1 0.0 %
+01dec2010 06:27:30 - 1 0.0 %
+01dec2010 07:02:15 - 1 0.0 %
+01dec2010 08:50:30 - 1 0.0 %
+01dec2010 09:10:15 - 1 0.0 %
+01dec2010 09:23:15 - 1 0.0 %
+01dec2010 09:41:45 - 1 0.0 %
+01feb2011 08:02:45 - 1 0.0 %
+01jan2011 04:05:00 - 1 0.0 %
+01mar2011 05:52:30 - 1 0.0 %
+01mar2011 08:08:30 - 1 0.0 %
+01may2011 05:28:30 - 1 0.0 %
+01may2011 05:33:45 - 1 0.0 %
+01may2011 05:43:15 - 1 0.0 %
+01may2011 06:00:15 - 1 0.0 %
+01may2011 06:36:15 - 1 0.0 %
+01may2011 07:19:30 - 1 0.0 %
+01may2011 07:30:45 - 1 0.0 %
+01may2011 07:32:15 - 1 0.0 %
+01nov2010 03:58:00 - 1 0.0 %
+01nov2010 04:34:45 - 1 0.0 %
+01nov2010 05:18:00 - 1 0.0 %
+01nov2010 05:21:45 - 1 0.0 %
+01nov2010 05:31:45 - 1 0.0 %
+01nov2010 05:34:45 - 1 0.0 %
+01nov2010 05:45:30 - 1 0.0 %
+01nov2010 06:34:00 - 1 0.0 %
+01nov2010 06:38:45 - 1 0.0 %
+01nov2010 07:13:30 - 1 0.0 %
+01nov2010 08:01:15 - 1 0.0 %
+01nov2010 08:28:15 - 1 0.0 %
+01oct2010 03:37:15 - 1 0.0 %
+01oct2010 04:34:15 - 1 0.0 %
+- 9 -
+
+--- PDF PAGE 15 ---
+Value Label Unweighted
+Frequency
+%
+01oct2010 04:41:45 - 1 0.0 %
+01oct2010 06:25:00 - 1 0.0 %
+01oct2010 06:26:30 - 1 0.0 %
+01oct2010 06:46:15 - 1 0.0 %
+01oct2010 06:46:45 - 1 0.0 %
+01oct2010 06:50:00 - 1 0.0 %
+01oct2010 07:42:45 - 1 0.0 %
+01oct2010 08:04:15 - 1 0.0 %
+01oct2010 08:14:00 - 1 0.0 %
+ Total 2,128 100%
+Please note that only the first 50 response categories are displayed in the PDF codebook. To view all response categories, please
+analyze the data file in the statistical package of your choice (SAS, SPSS, Stata, R).
+Based upon 2,128 valid cases out of 2,128 total cases.
+Location: 62-79 (width: 18; decimal: 0)
+Variable Type: character 
+ASSUMED_SLEEP: Duration of sleep interval (minutes)
+Duration of sleep interval (minutes)
+Value Label Unweighted
+Frequency
+%
+10.25 - 1 0.0 %
+14.25 - 1 0.0 %
+15.00 - 1 0.0 %
+15.50 - 1 0.0 %
+19.75 - 1 0.0 %
+22.00 - 1 0.0 %
+49.25 - 1 0.0 %
+50.00 - 1 0.0 %
+69.25 - 1 0.0 %
+72.25 - 1 0.0 %
+98.75 - 1 0.0 %
+101.25 - 1 0.0 %
+103.50 - 1 0.0 %
+122.50 - 1 0.0 %
+130.50 - 1 0.0 %
+139.50 - 1 0.0 %
+159.50 - 1 0.0 %
+160.25 - 1 0.0 %
+- 10 -
+
+--- PDF PAGE 16 ---
+Value Label Unweighted
+Frequency
+%
+166.25 - 1 0.0 %
+173.25 - 1 0.0 %
+175.75 - 1 0.0 %
+178.00 - 1 0.0 %
+195.00 - 1 0.0 %
+195.25 - 1 0.0 %
+197.00 - 1 0.0 %
+198.00 - 1 0.0 %
+203.25 - 1 0.0 %
+204.50 - 1 0.0 %
+207.25 - 1 0.0 %
+210.00 - 1 0.0 %
+214.75 - 1 0.0 %
+215.50 - 1 0.0 %
+221.00 - 1 0.0 %
+224.75 - 1 0.0 %
+225.50 - 1 0.0 %
+227.25 - 1 0.0 %
+231.00 - 1 0.0 %
+231.50 - 1 0.0 %
+233.75 - 1 0.0 %
+235.75 - 1 0.0 %
+236.00 - 2 0.1 %
+238.50 - 1 0.0 %
+240.00 - 1 0.0 %
+241.00 - 1 0.0 %
+242.00 - 1 0.0 %
+242.25 - 2 0.1 %
+242.75 - 1 0.0 %
+243.00 - 1 0.0 %
+243.75 - 1 0.0 %
+244.50 - 1 0.0 %
+ Total 2,128 100%
+Please note that only the first 50 response categories are displayed in the PDF codebook. To view all response categories, please
+analyze the data file in the statistical package of your choice (SAS, SPSS, Stata, R).
+Based upon 2,128 valid cases out of 2,128 total cases.
+• Mean: 472.14
+• Minimum: 10.25
+- 11 -
+
+--- PDF PAGE 17 ---
+• Maximum: 869.50
+• Standard Deviation: 104.39
+Location: 80-85 (width: 6; decimal: 2)
+Variable Type: numeric 
+ACTIGRAPH_SLEEP: Sleep time (minutes)
+Sleep time (minutes)
+Value Label Unweighted
+Frequency
+%
+10.25 - 1 0.0 %
+14.25 - 1 0.0 %
+14.75 - 1 0.0 %
+15.50 - 1 0.0 %
+19.75 - 1 0.0 %
+21.75 - 1 0.0 %
+33.00 - 1 0.0 %
+48.00 - 1 0.0 %
+48.50 - 1 0.0 %
+71.00 - 1 0.0 %
+90.00 - 1 0.0 %
+96.25 - 1 0.0 %
+100.00 - 1 0.0 %
+106.50 - 1 0.0 %
+110.00 - 1 0.0 %
+113.50 - 1 0.0 %
+113.75 - 1 0.0 %
+133.25 - 1 0.0 %
+134.75 - 1 0.0 %
+146.25 - 1 0.0 %
+147.75 - 1 0.0 %
+148.50 - 1 0.0 %
+164.50 - 1 0.0 %
+166.00 - 1 0.0 %
+167.75 - 1 0.0 %
+168.50 - 1 0.0 %
+176.00 - 1 0.0 %
+186.75 - 1 0.0 %
+187.25 - 1 0.0 %
+191.25 - 1 0.0 %
+192.75 - 1 0.0 %
+194.00 - 1 0.0 %
+- 12 -
+
+--- PDF PAGE 18 ---
+Value Label Unweighted
+Frequency
+%
+195.25 - 1 0.0 %
+196.25 - 1 0.0 %
+200.25 - 1 0.0 %
+200.75 - 2 0.1 %
+205.50 - 1 0.0 %
+206.50 - 1 0.0 %
+207.00 - 1 0.0 %
+209.25 - 1 0.0 %
+209.50 - 2 0.1 %
+209.75 - 1 0.0 %
+210.50 - 1 0.0 %
+210.75 - 1 0.0 %
+211.00 - 3 0.1 %
+215.25 - 1 0.0 %
+215.50 - 1 0.0 %
+218.75 - 1 0.0 %
+221.75 - 1 0.0 %
+222.75 - 1 0.0 %
+ Total 2,128 100%
+Please note that only the first 50 response categories are displayed in the PDF codebook. To view all response categories, please
+analyze the data file in the statistical package of your choice (SAS, SPSS, Stata, R).
+Based upon 2,128 valid cases out of 2,128 total cases.
+• Mean: 431.53
+• Minimum: 10.25
+• Maximum: 812.50
+• Standard Deviation: 95.83
+Location: 86-91 (width: 6; decimal: 2)
+Variable Type: numeric 
+WASO: WASO (minutes)
+WASO (minutes)
+Value Label Unweighted
+Frequency
+%
+0.00 - 4 0.2 %
+0.25 - 2 0.1 %
+1.25 - 2 0.1 %
+1.50 - 3 0.1 %
+2.00 - 2 0.1 %
+2.25 - 2 0.1 %
+- 13 -
+
+--- PDF PAGE 19 ---
+Value Label Unweighted
+Frequency
+%
+2.50 - 1 0.0 %
+2.75 - 1 0.0 %
+3.00 - 1 0.0 %
+3.25 - 1 0.0 %
+3.50 - 2 0.1 %
+3.75 - 1 0.0 %
+4.00 - 1 0.0 %
+4.25 - 2 0.1 %
+4.50 - 4 0.2 %
+4.75 - 2 0.1 %
+5.00 - 3 0.1 %
+5.25 - 3 0.1 %
+5.50 - 2 0.1 %
+5.75 - 4 0.2 %
+6.00 - 3 0.1 %
+6.25 - 4 0.2 %
+6.50 - 1 0.0 %
+6.75 - 4 0.2 %
+7.00 - 1 0.0 %
+7.25 - 4 0.2 %
+7.50 - 1 0.0 %
+7.75 - 6 0.3 %
+8.00 - 5 0.2 %
+8.25 - 6 0.3 %
+8.50 - 4 0.2 %
+8.75 - 5 0.2 %
+9.00 - 2 0.1 %
+9.25 - 5 0.2 %
+9.50 - 3 0.1 %
+9.75 - 6 0.3 %
+10.00 - 3 0.1 %
+10.25 - 9 0.4 %
+10.50 - 4 0.2 %
+10.75 - 5 0.2 %
+11.00 - 5 0.2 %
+11.25 - 10 0.5 %
+11.50 - 6 0.3 %
+11.75 - 16 0.8 %
+12.00 - 5 0.2 %
+- 14 -
+
+--- PDF PAGE 20 ---
+Value Label Unweighted
+Frequency
+%
+12.25 - 3 0.1 %
+12.50 - 11 0.5 %
+12.75 - 5 0.2 %
+13.00 - 11 0.5 %
+13.25 - 6 0.3 %
+ Total 2,128 100%
+Please note that only the first 50 response categories are displayed in the PDF codebook. To view all response categories, please
+analyze the data file in the statistical package of your choice (SAS, SPSS, Stata, R).
+Based upon 2,128 valid cases out of 2,128 total cases.
+• Mean: 40.46
+• Minimum: 0.00
+• Maximum: 269.75
+• Standard Deviation: 29.28
+Location: 92-97 (width: 6; decimal: 2)
+Variable Type: numeric 
+FRAGMENTATION: Fragmentation index (%)
+Fragmentation index (%)
+Value Label Unweighted
+Frequency
+%
+1.149999976158 - 1 0.0 %
+1.169999957085 - 1 0.0 %
+1.200000047684 - 1 0.0 %
+1.299999952316 - 1 0.0 %
+1.529999971390 - 1 0.0 %
+1.659999966621 - 1 0.0 %
+1.690000057220 - 1 0.0 %
+1.720000028610 - 1 0.0 %
+1.879999995232 - 1 0.0 %
+1.940000057220 - 1 0.0 %
+2.039999961853 - 1 0.0 %
+2.069999933243 - 1 0.0 %
+2.079999923706 - 1 0.0 %
+2.180000066757 - 1 0.0 %
+2.240000009537 - 1 0.0 %
+2.299999952316 - 1 0.0 %
+2.309999942780 - 3 0.1 %
+2.359999895096 - 1 0.0 %
+2.390000104904 - 2 0.1 %
+- 15 -
+
+--- PDF PAGE 21 ---
+Value Label Unweighted
+Frequency
+%
+2.500000000000 - 1 0.0 %
+2.539999961853 - 1 0.0 %
+2.559999942780 - 1 0.0 %
+2.579999923706 - 2 0.1 %
+2.599999904633 - 1 0.0 %
+2.670000076294 - 1 0.0 %
+2.690000057220 - 2 0.1 %
+2.700000047684 - 3 0.1 %
+2.750000000000 - 1 0.0 %
+2.789999961853 - 1 0.0 %
+2.849999904633 - 1 0.0 %
+2.970000028610 - 1 0.0 %
+3.019999980927 - 1 0.0 %
+3.029999971390 - 1 0.0 %
+3.039999961853 - 1 0.0 %
+3.069999933243 - 1 0.0 %
+3.089999914169 - 1 0.0 %
+3.109999895096 - 1 0.0 %
+3.190000057220 - 1 0.0 %
+3.220000028610 - 1 0.0 %
+3.279999971390 - 1 0.0 %
+3.289999961853 - 1 0.0 %
+3.299999952316 - 1 0.0 %
+3.309999942780 - 1 0.0 %
+3.339999914169 - 1 0.0 %
+3.349999904633 - 1 0.0 %
+3.410000085831 - 1 0.0 %
+3.460000038147 - 1 0.0 %
+3.470000028610 - 1 0.0 %
+3.519999980927 - 1 0.0 %
+3.529999971390 - 1 0.0 %
+ Total 2,128 100%
+Please note that only the first 50 response categories are displayed in the PDF codebook. To view all response categories, please
+analyze the data file in the statistical package of your choice (SAS, SPSS, Stata, R).
+Based upon 2,128 valid cases out of 2,128 total cases.
+• Mean: 14.945596811355
+• Minimum: 1.149999976158
+• Maximum: 52.470001220703
+• Standard Deviation: 7.331801874601
+- 16 -
+
+--- PDF PAGE 22 ---
+Location: 98-112 (width: 15; decimal: 12)
+Variable Type: numeric 
+PERCENT_SLEEP: round(100*(actigraph_sleep/assumed_sleep),0.01)
+Round(100*(actigraph_sleep/assumed_sleep),0.01)
+Value Label Unweighted
+Frequency
+%
+47.65000152588 - 1 0.0 %
+53.18000030518 - 1 0.0 %
+54.88999938965 - 1 0.0 %
+54.91999816895 - 1 0.0 %
+56.04999923707 - 1 0.0 %
+56.15999984742 - 1 0.0 %
+56.34999847413 - 1 0.0 %
+56.40999984742 - 1 0.0 %
+57.61000061036 - 1 0.0 %
+61.95000076294 - 1 0.0 %
+64.62999725342 - 1 0.0 %
+66.00000000000 - 1 0.0 %
+66.77999877930 - 1 0.0 %
+67.48999786377 - 1 0.0 %
+67.54000091553 - 1 0.0 %
+67.61000061036 - 1 0.0 %
+68.62999725342 - 1 0.0 %
+69.16999816895 - 1 0.0 %
+69.19000244141 - 1 0.0 %
+69.40000152588 - 1 0.0 %
+71.87999725342 - 1 0.0 %
+71.94000244141 - 1 0.0 %
+72.26000213624 - 1 0.0 %
+72.62999725342 - 1 0.0 %
+72.87000274659 - 1 0.0 %
+73.05999755860 - 1 0.0 %
+73.31999969483 - 1 0.0 %
+73.51000213624 - 1 0.0 %
+73.68000030518 - 1 0.0 %
+73.83000183106 - 1 0.0 %
+73.91000366211 - 1 0.0 %
+73.98000335694 - 1 0.0 %
+74.23000335694 - 1 0.0 %
+74.30999755860 - 1 0.0 %
+- 17 -
+
+--- PDF PAGE 23 ---
+Value Label Unweighted
+Frequency
+%
+74.44000244141 - 1 0.0 %
+74.62999725342 - 1 0.0 %
+74.73999786377 - 1 0.0 %
+74.84999847413 - 1 0.0 %
+74.93000030518 - 1 0.0 %
+75.04000091553 - 1 0.0 %
+75.19000244141 - 1 0.0 %
+75.19999694825 - 1 0.0 %
+75.40000152588 - 1 0.0 %
+75.54000091553 - 1 0.0 %
+75.76000213624 - 1 0.0 %
+75.97000122071 - 1 0.0 %
+76.13999938965 - 1 0.0 %
+76.20999908448 - 1 0.0 %
+76.30000305176 - 1 0.0 %
+76.36000061036 - 1 0.0 %
+ Total 2,128 100%
+Please note that only the first 50 response categories are displayed in the PDF codebook. To view all response categories, please
+analyze the data file in the statistical package of your choice (SAS, SPSS, Stata, R).
+Based upon 2,128 valid cases out of 2,128 total cases.
+• Mean: 91.52544174338
+• Minimum: 47.65000152588
+• Maximum: 100.00000000000
+• Standard Deviation: 5.70727374344
+Location: 113-127 (width: 15; decimal: 11)
+Variable Type: numeric 
+- 18 -

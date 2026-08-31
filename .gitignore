@@ -1,0 +1,48 @@
+# Data
+data/raw/
+data/interim/
+data/processed/
+*.csv
+*.tsv
+*.xlsx
+*.xls
+*.sav
+*.dta
+*.sas7bdat
+*.parquet
+
+# Python
+__pycache__/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# Models and generated artifacts
+models/
+*.pkl
+*.joblib
+*.onnx
+mlruns/
+
+# Local environment
+.env
+.env.*
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Writing / process documentation - not needed to run the code
+project_management/
+references/
+reports/
+notebooks/
+experiments/
+
+# Runtime junk
+deployment/flask_server.pid
+deployment/logs/

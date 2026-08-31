@@ -1,0 +1,17 @@
+{
+  "assumed_sleep_mean": 0.0030422779896458,
+  "actigraph_sleep_mean": 0.0,
+  "waso_mean": 0.0110592953974659,
+  "fragmentation_mean": 0.0093093776316131,
+  "percent_sleep_mean": 0.0,
+  "assumed_sleep_std": 0.0078918193315816,
+  "actigraph_sleep_std": 0.0023240614380014,
+  "waso_std": 0.005269205310294,
+  "fragmentation_std": 0.0073861603611391,
+  "percent_sleep_std": 0.0050299085568102,
+  "assumed_sleep_std_missing": 0.0,
+  "actigraph_sleep_std_missing": 0.0,
+  "waso_std_missing": 0.0,
+  "fragmentation_std_missing": 0.0001018690523652,
+  "percent_sleep_std_missing": 0.0
+}

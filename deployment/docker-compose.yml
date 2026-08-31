@@ -1,0 +1,12 @@
+services:
+  loneliness-risk-prototype:
+    build:
+      context: ..
+      dockerfile: deployment/Dockerfile
+    ports:
+      - "5050:5050"
+    environment:
+      - FLASK_ENV=production
+      - APP_HOST=0.0.0.0
+      - APP_PORT=5050
+    restart: unless-stopped

@@ -1,0 +1,119 @@
+{
+  "version": "1.0",
+  "date": "2026-06-14",
+  "dataset": {
+    "path": "data/processed/nshap_ds1_ds14_merged_sleep_loneliness.csv",
+    "subset_filter": "target_items_complete == 1",
+    "expected_n": 604,
+    "id_column": "ID"
+  },
+  "target": {
+    "name": "loneliness_risk_ge4",
+    "score": "ucla_loneliness_score",
+    "items": ["COMPANION2", "LEFTOUT2", "ISOLATED2"],
+    "positive_class": 1,
+    "threshold_primary": 4,
+    "threshold_sensitivity": [3, 5],
+    "construct_label": "UCLA three-item loneliness-risk target"
+  },
+  "features": {
+    "primary_sleep_only": [
+      "assumed_sleep_mean",
+      "actigraph_sleep_mean",
+      "waso_mean",
+      "fragmentation_mean",
+      "percent_sleep_mean",
+      "assumed_sleep_std",
+      "actigraph_sleep_std",
+      "waso_std",
+      "fragmentation_std",
+      "percent_sleep_std"
+    ],
+    "exploratory_sleep": [
+      "assumed_sleep_min",
+      "assumed_sleep_max",
+      "actigraph_sleep_min",
+      "actigraph_sleep_max",
+      "waso_min",
+      "waso_max",
+      "fragmentation_min",
+      "fragmentation_max",
+      "percent_sleep_min",
+      "percent_sleep_max",
+      "sleep_nights_observed"
+    ],
+    "subgroup_or_sensitivity_covariates": [
+      "AGE",
+      "GENDER",
+      "RACE_RECODE",
+      "EDUC",
+      "MARITLST"
+    ],
+    "forbidden_predictors": [
+      "COMPANION2",
+      "LEFTOUT2",
+      "ISOLATED2",
+      "ucla_loneliness_score",
+      "loneliness_risk_ge4",
+      "target_items_complete"
+    ]
+  },
+  "preprocessing": {
+    "numeric_imputation": "median_inside_cv",
+    "scaling": "standardize_inside_cv_for_linear_svm_knn",
+    "std_missing_indicators": true,
+    "target_imputation": "none"
+  },
+  "validation": {
+    "outer_cv": {
+      "type": "RepeatedStratifiedKFold",
+      "folds": 5,
+      "repeats": 3,
+      "random_state": 42
+    },
+    "inner_cv": {
+      "type": "StratifiedKFold",
+      "folds": 3,
+      "shuffle": true,
+      "random_state": 42
+    },
+    "hyperparameter_tuning": "inside_inner_cv",
+    "final_refit": "train_selected_model_on_all_604_complete_cases_for_prototype_only"
+  },
+  "models": {
+    "mandatory": [
+      "dummy_classifier",
+      "logistic_regression",
+      "decision_tree",
+      "random_forest",
+      "extra_trees",
+      "gradient_boosting",
+      "support_vector_machine",
+      "k_nearest_neighbours"
+    ],
+    "optional_if_available": [
+      "xgboost",
+      "lightgbm",
+      "catboost"
+    ],
+    "excluded_primary": [
+      {
+        "name": "lstm",
+        "reason": "Only up to three nights per participant and current data are aggregated; high overfitting risk."
+      }
+    ]
+  },
+  "metrics": {
+    "primary": ["roc_auc", "pr_auc"],
+    "threshold_metrics": ["recall", "specificity", "precision", "f1", "balanced_accuracy"],
+    "calibration": ["brier_score", "calibration_curve"],
+    "uncertainty": "mean_sd_and_95_percent_ci_from_outer_cv_or_bootstrap"
+  },
+  "explainability": {
+    "global": ["permutation_importance", "shap_if_available"],
+    "local_cases": ["true_positive", "false_positive", "true_negative", "false_negative"],
+    "stability": "feature_rank_stability_across_folds_or_bootstrap",
+    "causal_warning": "explanations describe model behaviour, not causal effects"
+  }
+}
+

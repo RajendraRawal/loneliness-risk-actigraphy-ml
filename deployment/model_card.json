@@ -1,0 +1,35 @@
+{
+  "model_name": "K-Nearest Neighbours",
+  "model_version": "EXP-STEP5-PRIMARY-SLEEP/k_nearest_neighbours",
+  "target": "UCLA three-item loneliness-risk target",
+  "intended_use": "MSc dissertation research prototype for demonstrating transparent risk scoring from actigraphy-derived sleep summary features.",
+  "not_intended_for": [
+    "clinical diagnosis",
+    "autonomous care decisions",
+    "screening without professional interpretation",
+    "claims about objective social isolation"
+  ],
+  "training_data": {
+    "source": "NSHAP Round 2 DS1 Core Survey and DS14 Sleep Statistics",
+    "complete_target_cases": 604,
+    "positive_cases": 256,
+    "negative_cases": 348,
+    "feature_count": 15
+  },
+  "cross_validated_performance": {
+    "roc_auc_mean": 0.5360603037201502,
+    "pr_auc_mean": 0.4754190868158377,
+    "recall_mean": 0.799396681749623,
+    "specificity_mean": 0.2222774327122153,
+    "precision_mean": 0.4309030292543336,
+    "brier_score_mean": 0.2828193982083158
+  },
+  "limitations": [
+    "Weak discrimination: ROC-AUC close to chance.",
+    "Poor specificity under recall-oriented thresholding.",
+    "Sleep-only features are insufficient for reliable standalone detection.",
+    "Target measures loneliness risk, not objective social isolation.",
+    "Explanations are heuristic and not causal."
+  ],
+  "ethical_notice": "Use only as a research demonstration. Outputs may create stigma or false reassurance if misused."
+}
